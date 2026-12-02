@@ -1,0 +1,21 @@
+body {
+    background-color: #eef2f7;
+    font-family: Arial,sans-serif;
+}
+.top-bar{
+    background-color: #0d9488;
+}
+.form-box,
+.result-box{
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border-top: 4px solid #0d9488;
+}
+.result-box{
+    min-height: 180px;
+}
+.footer-text{
+    color: gray;
+    font-size: 12px;
+}
